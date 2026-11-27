@@ -1,4 +1,9 @@
 # What changed: one entry per content update, newest first. See content/guide/adding-content.md, step 6.
+- date: "2026-11-27"
+  title: General domains between two curves
+  text: |
+    The double integrals over general regions topic now states the two general cases from the lecture 7 notes, page 4: vertical strips with g(x) <= y <= h(x) and horizontal strips with k(y) <= x <= l(y). Both inner limits are functions there, where the earlier examples had a constant at one end. A plain explanation and a Key points line go with the statement.
+  nodes: [l7-general-regions]
 - date: "2026-11-17"
   title: Final exam scope and lecture 8
   text: |

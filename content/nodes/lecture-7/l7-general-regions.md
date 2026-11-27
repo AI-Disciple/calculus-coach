@@ -64,6 +64,38 @@ text: |
   If the formula for the upper boundary changes at a point, split the outer interval there and write one iterated integral on each piece.
 :::
 
+::: formal-statement
+kind: definition
+title: General domains between two curves
+source:
+  source: lecture-notes-7
+  page: 4
+text: |
+  A region can be bounded by two curves, and both inner limits may then be functions of the outer variable. There are two cases.
+
+  - **Vertical strips.** \(D = \{a \le x \le b,\ g(x) \le y \le h(x)\}\), with \(g \le h\) on \([a,b]\). The curve \(y = g(x)\) is the bottom and \(y = h(x)\) is the top.
+  - **Horizontal strips.** \(D = \{c \le y \le d,\ k(y) \le x \le l(y)\}\), with \(k \le l\) on \([c,d]\). The curve \(x = k(y)\) is the left side and \(x = l(y)\) is the right side.
+
+  The iterated integrals are
+  \[
+  \iint_D f\, dA = \int_a^b \int_{g(x)}^{h(x)} f(x,y)\, dy\, dx
+  \]
+  for vertical strips, and
+  \[
+  \iint_D f\, dA = \int_c^d \int_{k(y)}^{l(y)} f(x,y)\, dx\, dy
+  \]
+  for horizontal strips.
+:::
+
+::: plain-explanation
+text: |
+  In the first case a slice at a fixed \(x\) is a vertical segment. Its lower end sits on the bottom curve \(g(x)\) and its upper end on the top curve \(h(x)\), so the inner integral runs between the two curves. In the second case the slice at a fixed \(y\) is a horizontal segment between the left curve \(k(y)\) and the right curve \(l(y)\).
+
+  The outer limits are the extreme values of the outer variable, which are numbers. The inner limits are read off the two curves. The lower limit is the bottom curve (or the left curve), so that it is the smaller of the two.
+
+  The earlier region \(0 \le y \le x^2\) is the first case with \(g(x) = 0\) and \(h(x) = x^2\). A region such as \(x^2 \le y \le \sqrt{x}\) on \(0 \le x \le 1\) has a curve at each end. Its slice is the segment between the two parabolas, and its length \(\sqrt{x} - x^2\) is the integral of \(1\) over that slice.
+:::
+
 ::: worked-example
 title: Volume over the parabolic region
 problem: |
@@ -229,6 +261,7 @@ text: |
   - Hold the outer variable fixed and integrate the inner variable between the curves that bound the slice. The inner limits are functions of the outer variable, and the outer integral adds the slice areas.
   - For \(0 \le x \le 1\), \(0 \le y \le x^2\), the order \(dy\,dx\) gives \(\iint_D f(x,y)\, dA = \int_0^1 \int_0^{x^2} f(x,y)\, dy\, dx\). The inner integral is the area of the face of the slice at a fixed \(x\).
   - If the formula for the upper boundary changes at a point, split the outer interval there and write one iterated integral on each piece.
+  - When two curves bound the region, both inner limits are functions. Vertical strips give \(\int_a^b \int_{g(x)}^{h(x)} f\, dy\, dx\) for \(g(x) \le y \le h(x)\), and horizontal strips give \(\int_c^d \int_{k(y)}^{l(y)} f\, dx\, dy\) for \(k(y) \le x \le l(y)\).
   - The usual slip integrates \(y\) from \(0\) to \(1\) and \(x\) from \(0\) to \(1\) over the triangle \(x + y \le 1\). Those limits describe the square \([0,1]\times[0,1]\). The triangle needs \(y\) from \(0\) to \(1 - x\), and for the integrand \(1\) the square gives \(1\) while the triangle gives \(\frac{1}{2}\).
 :::
 
